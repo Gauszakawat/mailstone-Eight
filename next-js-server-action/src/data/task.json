@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Complete React Project",
+    "description": "Build a responsive React dashboard with Tailwind CSS.",
+    "status": "In Progress",
+    "priority": "High",
+    "due_date": "2026-06-10",
+    "assigned_to": "John Doe"
+  },
+  {
+    "id": 2,
+    "title": "Design Landing Page",
+    "description": "Create a modern landing page UI for a startup website.",
+    "status": "Completed",
+    "priority": "Medium",
+    "due_date": "2026-05-28",
+    "assigned_to": "Sarah Smith"
+  },
+  {
+    "id": 3,
+    "title": "Fix Authentication Bug",
+    "description": "Resolve login and token refresh issues in the app.",
+    "status": "Pending",
+    "priority": "High",
+    "due_date": "2026-06-05",
+    "assigned_to": "Michael Brown"
+  },
+  {
+    "id": 4,
+    "title": "Write API Documentation",
+    "description": "Document all backend API endpoints with examples.",
+    "status": "In Progress",
+    "priority": "Low",
+    "due_date": "2026-06-15",
+    "assigned_to": "Emily Johnson"
+  },
+  {
+    "id": 5,
+    "title": "Optimize Database",
+    "description": "Improve query performance and indexing.",
+    "status": "Pending",
+    "priority": "High",
+    "due_date": "2026-06-20",
+    "assigned_to": "David Wilson"
+  },
+  {
+    "id": 6,
+    "title": "Deploy Production Build",
+    "description": "Deploy the latest version of the application to production.",
+    "status": "Completed",
+    "priority": "Medium",
+    "due_date": "2026-05-30",
+    "assigned_to": "Sophia Lee"
+  }
+]
